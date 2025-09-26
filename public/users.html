@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Registro</h2>
+    <form id="postUserForm">
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="password">Contraseña:</label>
+      <input type="text" id="password" name="password" required>
+
+      <button type="submit">Guardar</button>
+    </form>
+    <p id="postNoSqlResult"></p>
+    <p class="register-link"> ¿Existe tu cuenta? <a href="login.html"> Ingresa </a> </p>
+  </div>
+  <script src="./js/Postusers.js"></script>
+</body>
+</html>
